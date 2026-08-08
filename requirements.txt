@@ -1,0 +1,6 @@
+neo4j>=5.0.0
+falkordb
+python-dotenv
+numpy
+matplotlib
+tqdm
